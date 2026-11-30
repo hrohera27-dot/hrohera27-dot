@@ -17,6 +17,15 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 - Profiles: [LinkedIn](https://www.linkedin.com/in/hemant-k-rohera-a8327323/) · [Crunchbase](https://www.crunchbase.com/person/hemant-rohera) · [about.me](https://about.me/hemantrohera)
 - All deposits on Zenodo: https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0005-3275-1743%22
 
+### Latest writing (December 2026)
+
+- [Hemant Rohera: three granted patent families, three different engineering problems](https://www.linkedin.com/pulse/hemant-rohera-three-granted-patent-families-different-hemant-k-rohera-iodnf/) — LinkedIn
+- [Why a battery works better with a supercapacitor partner](https://medium.com/@hrohera27/electrification-asks-one-battery-to-do-two-jobs-at-once-hold-energy-for-hours-and-deliver-or-bf8915bcb99f) — Medium
+- [How OMNIA Drive decides where a vehicle's power comes from: US 11,117,476 B2 read as an algorithm](https://hemantkrohera.hashnode.dev/how-omnia-drive-decides-where-a-vehicle-s-power-comes-from-hemant-rohera-s-us-11-117-476-b2-read-as-an-algorithm) — Hashnode
+- [Hemant Rohera: a timeline from the public record](https://hemantrohera.substack.com/p/hemant-rohera-a-timeline-from-the) — Substack
+- [Three granted inventions, with drawing sheets](https://hrohera27-dot.github.io/hemant-rohera-inventions/) — GitHub Pages
+- [All articles, by topic](https://hemantrohera.com/hemant-rohera-articles.html)
+
 ### At a glance
 
 3 granted US patents · 15 journal articles (1 indexed in PubMed) · 12 preprints · 8 technical notes · 4 datasets and code · 3 manuscripts under peer review
