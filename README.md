@@ -1,5 +1,7 @@
 # Hemant Rohera (Hemant Karamchand Rohera, Hemant K. Rohera)
 
+<img src="https://hemantrohera.com/figures/hemant-rohera-portrait.jpg" alt="Hemant Rohera (Hemant Karamchand Rohera), engineer and inventor, Pune, India" width="160" align="right">
+
 Inventor and engineer, Pune, India. Sole named inventor on three granted patent families — **eMedica** (bioelectronic medical device), the **Hybrid Power Pack** (battery–supercapacitor energy storage) and **OMNIA Drive** (vehicle power conditioning).
 
 - Ventures: Rohera Emerging Energies (Hybrid Power Pack) — https://nextgenpowerpack.com/ · Rohera Industries (OMNIA Drive) — https://www.roheraindustries.com/
