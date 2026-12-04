@@ -28,7 +28,7 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 
 ### At a glance
 
-3 granted US patents · 15 journal articles (1 indexed in PubMed) · 19 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
+3 granted US patents · 15 journal articles (1 indexed in PubMed) · 29 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
 
 ### Hybrid Power Pack — open-access papers, code and data
 
@@ -70,6 +70,16 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 | Surface electrical stimulation for painful diabetic neuropathy — systematic review protocol (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834271](https://doi.org/10.5281/zenodo.24834271) |
 | Non-invasive electrical stimulation in Parkinson's disease — narrative review (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834275](https://doi.org/10.5281/zenodo.24834275) |
 | Electrical stimulation during haemodialysis — narrative review (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834277](https://doi.org/10.5281/zenodo.24834277) |
+| Wound electric field and stimulation as an adjunct to wound care — narrative review with an uncontrolled hospital record (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834849](https://doi.org/10.5281/zenodo.24834849) |
+| Electrical muscle stimulation as an adjunct in type 2 diabetes — narrative review with uncontrolled hospital records (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834856](https://doi.org/10.5281/zenodo.24834856) |
+| Stimulation-based therapy as an adjunct in hypertension — narrative review with an uncontrolled hospital record (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834858](https://doi.org/10.5281/zenodo.24834858) |
+| One device that senses and stimulates — design rationale (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834884](https://doi.org/10.5281/zenodo.24834884) |
+| Twenty claims, six functions — published evidence behind each element of US 12,226,183 B2 (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834890](https://doi.org/10.5281/zenodo.24834890) |
+| Application-specific bioelectronic devices on one platform — intended uses and independent evidence (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834894](https://doi.org/10.5281/zenodo.24834894) |
+| Electrical stimulation in polycystic ovary syndrome — narrative review (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834900](https://doi.org/10.5281/zenodo.24834900) |
+| Electrical stimulation for erectile dysfunction and premature ejaculation — narrative review (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834908](https://doi.org/10.5281/zenodo.24834908) |
+| Stimulation in prostate-related conditions — narrative review (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834913](https://doi.org/10.5281/zenodo.24834913) |
+| Electrical stimulation and light therapy in supportive cancer care — narrative review (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834917](https://doi.org/10.5281/zenodo.24834917) |
 
 Every number in these papers is derived from first principles or a cited source. The papers are preprints, not peer reviewed.
 
