@@ -28,7 +28,7 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 
 ### At a glance
 
-3 granted US patents · 15 journal articles (1 indexed in PubMed) · 15 preprints · 8 technical notes · 5 datasets and code · 3 manuscripts under peer review
+3 granted US patents · 15 journal articles (1 indexed in PubMed) · 15 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
 
 ### Hybrid Power Pack — open-access papers, code and data
 
@@ -44,11 +44,12 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 | Calculation scripts and working data — Platform (MIT) | — | [10.5281/zenodo.22991759](https://doi.org/10.5281/zenodo.22991759) |
 | Calculation script — finite supercapacitor under pulsed loads (MIT) | — | [10.5281/zenodo.24827365](https://doi.org/10.5281/zenodo.24827365) |
 
-### OMNIA Drive — open-access preprint
+### OMNIA Drive — open-access preprint and code
 
 | Work | DOI (all versions) |
 |---|---|
 | **Threshold, split and band** — the three settings a state-of-charge routing rule leaves open in a multi-source vehicle power unit, and what fixes them | [10.5281/zenodo.24821520](https://doi.org/10.5281/zenodo.24821520) |
+| Calculation script — state-of-charge routing rule (MIT) | [10.5281/zenodo.24830292](https://doi.org/10.5281/zenodo.24830292) |
 
 ### Energy harvesting and power systems — open-access preprint
 

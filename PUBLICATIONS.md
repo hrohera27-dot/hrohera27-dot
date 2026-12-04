@@ -59,6 +59,7 @@ All grants by jurisdiction: https://hemantrohera.com/patent-register.html
 - *Two Stores, One Power Pack — calculation scripts and working data* (software) — doi:[10.5281/zenodo.22991757](https://doi.org/10.5281/zenodo.22991757)
 - *The Hybrid Power Pack as a Platform — calculation scripts and working data* (software) — doi:[10.5281/zenodo.22991759](https://doi.org/10.5281/zenodo.22991759)
 - *Calculation script: closed-form periodic solution and time-stepped check for a battery–supercapacitor pair under pulsed loads* (software) — doi:[10.5281/zenodo.24827365](https://doi.org/10.5281/zenodo.24827365)
+- *Calculation script: state-of-charge routing rule with threshold, split and band in a multi-source vehicle power unit* (software) — doi:[10.5281/zenodo.24830292](https://doi.org/10.5281/zenodo.24830292)
 
 ## Other co-authored journal articles (2022–2026)
 
