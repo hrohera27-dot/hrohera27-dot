@@ -28,7 +28,7 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 
 ### At a glance
 
-3 granted US patents · 15 journal articles (1 indexed in PubMed) · 12 preprints · 8 technical notes · 4 datasets and code · 3 manuscripts under peer review
+3 granted US patents · 15 journal articles (1 indexed in PubMed) · 15 preprints · 8 technical notes · 4 datasets and code · 3 manuscripts under peer review
 
 ### Hybrid Power Pack — open-access papers, code and data
 
@@ -38,8 +38,16 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 | **Two Stores, One Power Pack** — the physics of battery–supercapacitor hybridisation | [two-stores-one-power-pack](https://hemantrohera.com/two-stores-one-power-pack.html) | [10.5281/zenodo.22958076](https://doi.org/10.5281/zenodo.22958076) |
 | **The Hybrid Power Pack as a Platform** — claim-by-claim engineering analysis of US 10,523,019 B2 | [hpp-platform-balancing-protection-charging](https://hemantrohera.com/hpp-platform-balancing-protection-charging.html) | [10.5281/zenodo.22970638](https://doi.org/10.5281/zenodo.22970638) |
 | **Sizing Supercapacitors for Minimum Weight Across Twelve Applications** | — | [10.5281/zenodo.23301485](https://doi.org/10.5281/zenodo.23301485) |
+| **How much of the ideal buffering benefit does a finite supercapacitor deliver?** — closed-form periodic solution for a battery–supercapacitor pair under pulsed loads | [research index](https://hemantrohera.com/research-index.html) | [10.5281/zenodo.24820365](https://doi.org/10.5281/zenodo.24820365) |
+| **Where combining an energy store with a power store pays** — a pulse-width rule applied to fourteen duty cycles | [research index](https://hemantrohera.com/research-index.html) | [10.5281/zenodo.24820673](https://doi.org/10.5281/zenodo.24820673) |
 | Calculation scripts and working data — Two Stores (MIT) | — | [10.5281/zenodo.22991757](https://doi.org/10.5281/zenodo.22991757) |
 | Calculation scripts and working data — Platform (MIT) | — | [10.5281/zenodo.22991759](https://doi.org/10.5281/zenodo.22991759) |
+
+### OMNIA Drive — open-access preprint
+
+| Work | DOI (all versions) |
+|---|---|
+| **Threshold, split and band** — the three settings a state-of-charge routing rule leaves open in a multi-source vehicle power unit, and what fixes them | [10.5281/zenodo.24821520](https://doi.org/10.5281/zenodo.24821520) |
 
 ### Energy harvesting and power systems — open-access preprint
 
