@@ -1,6 +1,6 @@
 # Publications — Hemant K. Rohera
 
-ORCID [0009-0005-3275-1743](https://orcid.org/0009-0005-3275-1743) · Updated 21 November 2026 · Full index with labels: https://hemantrohera.com/research-index.html · BibTeX: [publications.bib](publications.bib)
+ORCID [0009-0005-3275-1743](https://orcid.org/0009-0005-3275-1743) · Updated 4 December 2026 · Full index with labels: https://hemantrohera.com/research-index.html · BibTeX: [publications.bib](publications.bib)
 
 Preprints and technical notes are not peer-reviewed. Concept DOIs always open the latest version.
 
@@ -38,6 +38,10 @@ All grants by jurisdiction: https://hemantrohera.com/patent-register.html
 - *Reporting and Classifying Bioelectric Claims: A Minimum Parameter Set and an Evidence Classification for Studies Applying Electrical Energy to Tissue* (2026, preprint, v0.3.3) — doi:[10.5281/zenodo.23043340](https://doi.org/10.5281/zenodo.23043340)
 - *Voltage, current and frequency parameters in bioelectric therapeutic devices: a scoping review of the design space* (2026, preprint, v1.2) — doi:[10.5281/zenodo.22718287](https://doi.org/10.5281/zenodo.22718287) — Also posted on Research Square: 10.21203/rs.3.rs-11167527/v1
 - *The Electrical Body: what membrane voltage does, what applied current can and cannot do, and where eMedica's Voltage–Current–Frequency therapy sits in the evidence* (2026, preprint, v1.2) — doi:[10.5281/zenodo.22719203](https://doi.org/10.5281/zenodo.22719203)
+- *Does stimulation dose explain the conflicting evidence on transcutaneous electrical stimulation for knee osteoarthritis pain? Protocol for a systematic review and meta-regression of randomised sham-controlled trials* (2026, protocol preprint, v1; with R. Chouhan and D. Nagpal) — doi:[10.5281/zenodo.24834265](https://doi.org/10.5281/zenodo.24834265)
+- *Surface electrical stimulation for painful diabetic peripheral neuropathy: protocol for a systematic review and meta-analysis of randomised sham-controlled trials, with analysis of stimulation dose and durability of effect* (2026, protocol preprint, v1; with R. Chouhan and D. Nagpal) — doi:[10.5281/zenodo.24834271](https://doi.org/10.5281/zenodo.24834271)
+- *Non-invasive electrical stimulation in Parkinson's disease as an adjunct to medication: a narrative review of what is known and what is missing* (2026, preprint, v1; with R. Chouhan and D. Nagpal) — doi:[10.5281/zenodo.24834275](https://doi.org/10.5281/zenodo.24834275)
+- *Electrical stimulation during haemodialysis as an adjunct to standard renal care: a narrative review of muscle, mobility and symptom outcomes* (2026, preprint, v1; with R. Chouhan and D. Nagpal) — doi:[10.5281/zenodo.24834277](https://doi.org/10.5281/zenodo.24834277)
 - *Reporting standards for claims about bioelectronic and energy-storage devices: denominators, scope statements, and the arithmetic of a zero* (2026, preprint, v1.0) — doi:[10.5281/zenodo.22828647](https://doi.org/10.5281/zenodo.22828647)
 - *Controlled Electromagnetic and Electrical Stimulation of the Agricultural Root Zone: A Testable Framework for Investigating Plant Growth, Stress Responses and Crop Protection* (2026, working paper, v1.0) — doi:[10.5281/zenodo.22829811](https://doi.org/10.5281/zenodo.22829811)
 

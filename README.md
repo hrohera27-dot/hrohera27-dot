@@ -28,7 +28,7 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 
 ### At a glance
 
-3 granted US patents · 15 journal articles (1 indexed in PubMed) · 15 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
+3 granted US patents · 15 journal articles (1 indexed in PubMed) · 19 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
 
 ### Hybrid Power Pack — open-access papers, code and data
 
@@ -66,6 +66,10 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 | A Review of Physical-Energy Approaches to Therapeutic Modulation | [10.5281/zenodo.22827989](https://doi.org/10.5281/zenodo.22827989) |
 | Reporting and Classifying Bioelectric Claims | [10.5281/zenodo.23043340](https://doi.org/10.5281/zenodo.23043340) |
 | Voltage, current and frequency parameters in bioelectric therapeutic devices: a scoping review | [10.5281/zenodo.22718287](https://doi.org/10.5281/zenodo.22718287) |
+| TENS for knee osteoarthritis pain — systematic review and meta-regression protocol (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834265](https://doi.org/10.5281/zenodo.24834265) |
+| Surface electrical stimulation for painful diabetic neuropathy — systematic review protocol (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834271](https://doi.org/10.5281/zenodo.24834271) |
+| Non-invasive electrical stimulation in Parkinson's disease — narrative review (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834275](https://doi.org/10.5281/zenodo.24834275) |
+| Electrical stimulation during haemodialysis — narrative review (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834277](https://doi.org/10.5281/zenodo.24834277) |
 
 Every number in these papers is derived from first principles or a cited source. The papers are preprints, not peer reviewed.
 
