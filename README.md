@@ -28,7 +28,7 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 
 ### At a glance
 
-3 granted US patents · 15 journal articles (1 indexed in PubMed) · 29 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
+3 granted US patents · 15 journal articles (1 indexed in PubMed) · 31 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
 
 ### Hybrid Power Pack — open-access papers, code and data
 
@@ -40,6 +40,7 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 | **Sizing Supercapacitors for Minimum Weight Across Twelve Applications** | — | [10.5281/zenodo.23301485](https://doi.org/10.5281/zenodo.23301485) |
 | **How much of the ideal buffering benefit does a finite supercapacitor deliver?** — closed-form periodic solution for a battery–supercapacitor pair under pulsed loads | [research index](https://hemantrohera.com/research-index.html) | [10.5281/zenodo.24820365](https://doi.org/10.5281/zenodo.24820365) |
 | **Where combining an energy store with a power store pays** — a pulse-width rule applied to fourteen duty cycles | [research index](https://hemantrohera.com/research-index.html) | [10.5281/zenodo.24820673](https://doi.org/10.5281/zenodo.24820673) |
+| **Twenty claims, five functions** — the engineering evidence behind each element of the Hybrid Power Pack claims (US 10,523,019 B2); design analysis, no new measurements | [research index](https://hemantrohera.com/research-index.html) | [10.5281/zenodo.24836475](https://doi.org/10.5281/zenodo.24836475) |
 | Calculation scripts and working data — Two Stores (MIT) | — | [10.5281/zenodo.22991757](https://doi.org/10.5281/zenodo.22991757) |
 | Calculation scripts and working data — Platform (MIT) | — | [10.5281/zenodo.22991759](https://doi.org/10.5281/zenodo.22991759) |
 | Calculation script — finite supercapacitor under pulsed loads (MIT) | — | [10.5281/zenodo.24827365](https://doi.org/10.5281/zenodo.24827365) |
@@ -49,6 +50,7 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 | Work | DOI (all versions) |
 |---|---|
 | **Threshold, split and band** — the three settings a state-of-charge routing rule leaves open in a multi-source vehicle power unit, and what fixes them | [10.5281/zenodo.24821520](https://doi.org/10.5281/zenodo.24821520) (version 2: [10.5281/zenodo.24832150](https://doi.org/10.5281/zenodo.24832150)) |
+| **Eleven claims, three functions** — the engineering evidence and energy accounting behind each element of the OMNIA Drive claims (US 11,117,476 B2); design analysis, no measurements | [10.5281/zenodo.24836477](https://doi.org/10.5281/zenodo.24836477) |
 | Calculation script — state-of-charge routing rule (MIT) | [10.5281/zenodo.24830292](https://doi.org/10.5281/zenodo.24830292) |
 
 ### Energy harvesting and power systems — open-access preprint
