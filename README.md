@@ -48,7 +48,7 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 
 | Work | DOI (all versions) |
 |---|---|
-| **Threshold, split and band** — the three settings a state-of-charge routing rule leaves open in a multi-source vehicle power unit, and what fixes them | [10.5281/zenodo.24821520](https://doi.org/10.5281/zenodo.24821520) |
+| **Threshold, split and band** — the three settings a state-of-charge routing rule leaves open in a multi-source vehicle power unit, and what fixes them | [10.5281/zenodo.24821520](https://doi.org/10.5281/zenodo.24821520) (version 2: [10.5281/zenodo.24832150](https://doi.org/10.5281/zenodo.24832150)) |
 | Calculation script — state-of-charge routing rule (MIT) | [10.5281/zenodo.24830292](https://doi.org/10.5281/zenodo.24830292) |
 
 ### Energy harvesting and power systems — open-access preprint
