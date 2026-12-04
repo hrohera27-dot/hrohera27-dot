@@ -58,6 +58,7 @@ All grants by jurisdiction: https://hemantrohera.com/patent-register.html
 - *Reference database, calculations and verification record for "Bioelectrical Parameters of Living Systems" and its companion manuscripts: 213 verified sources, and every quoted value checked against its source* (dataset) — doi:[10.5281/zenodo.22831175](https://doi.org/10.5281/zenodo.22831175)
 - *Two Stores, One Power Pack — calculation scripts and working data* (software) — doi:[10.5281/zenodo.22991757](https://doi.org/10.5281/zenodo.22991757)
 - *The Hybrid Power Pack as a Platform — calculation scripts and working data* (software) — doi:[10.5281/zenodo.22991759](https://doi.org/10.5281/zenodo.22991759)
+- *Calculation script: closed-form periodic solution and time-stepped check for a battery–supercapacitor pair under pulsed loads* (software) — doi:[10.5281/zenodo.24827365](https://doi.org/10.5281/zenodo.24827365)
 
 ## Other co-authored journal articles (2022–2026)
 

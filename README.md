@@ -28,7 +28,7 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 
 ### At a glance
 
-3 granted US patents · 15 journal articles (1 indexed in PubMed) · 15 preprints · 8 technical notes · 4 datasets and code · 3 manuscripts under peer review
+3 granted US patents · 15 journal articles (1 indexed in PubMed) · 15 preprints · 8 technical notes · 5 datasets and code · 3 manuscripts under peer review
 
 ### Hybrid Power Pack — open-access papers, code and data
 
@@ -42,6 +42,7 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 | **Where combining an energy store with a power store pays** — a pulse-width rule applied to fourteen duty cycles | [research index](https://hemantrohera.com/research-index.html) | [10.5281/zenodo.24820673](https://doi.org/10.5281/zenodo.24820673) |
 | Calculation scripts and working data — Two Stores (MIT) | — | [10.5281/zenodo.22991757](https://doi.org/10.5281/zenodo.22991757) |
 | Calculation scripts and working data — Platform (MIT) | — | [10.5281/zenodo.22991759](https://doi.org/10.5281/zenodo.22991759) |
+| Calculation script — finite supercapacitor under pulsed loads (MIT) | — | [10.5281/zenodo.24827365](https://doi.org/10.5281/zenodo.24827365) |
 
 ### OMNIA Drive — open-access preprint
 
