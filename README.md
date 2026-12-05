@@ -2,7 +2,7 @@
 
 <img src="https://hemantrohera.com/figures/hemant-rohera-portrait.jpg" alt="Hemant Rohera (Hemant Karamchand Rohera), engineer and inventor, Pune, India" width="160" align="right">
 
-Inventor and engineer, Pune, India. Sole named inventor on three granted patent families — **eMedica** (bioelectronic medical device), the **Hybrid Power Pack** (battery–supercapacitor energy storage) and **OMNIA Drive** (vehicle power conditioning).
+Inventor and engineer, Pune, India. Granted patents for **eMedica** (US 12,226,183 B2), the **Hybrid Power Pack** (US 10,523,019 B2; battery–supercapacitor energy storage) and **OMNIA Drive** (US 11,117,476 B2; vehicle power conditioning).
 
 - Ventures: Rohera Emerging Energies (Hybrid Power Pack) — https://nextgenpowerpack.com/ · Rohera Industries (OMNIA Drive) — https://www.roheraindustries.com/
 - YouTube: eMedica — https://www.youtube.com/@emedicaroherahealthcare · Next Gen Power Pack (Hybrid Power Pack & OMNIA Drive) — https://www.youtube.com/@NextGenPowerPack
@@ -19,16 +19,16 @@ Inventor and engineer, Pune, India. Sole named inventor on three granted patent 
 
 ### Latest writing (December 2026)
 
-- [Hemant Rohera: three granted patent families, three different engineering problems](https://www.linkedin.com/pulse/hemant-rohera-three-granted-patent-families-different-hemant-k-rohera-iodnf/) — LinkedIn
+- [Hemant Rohera: the granted patent families and the engineering problem behind each](https://www.linkedin.com/pulse/hemant-rohera-three-granted-patent-families-different-hemant-k-rohera-iodnf/) — LinkedIn
 - [Why a battery works better with a supercapacitor partner](https://medium.com/@hrohera27/electrification-asks-one-battery-to-do-two-jobs-at-once-hold-energy-for-hours-and-deliver-or-bf8915bcb99f) — Medium
 - [How OMNIA Drive decides where a vehicle's power comes from: US 11,117,476 B2 read as an algorithm](https://hemantkrohera.hashnode.dev/how-omnia-drive-decides-where-a-vehicle-s-power-comes-from-hemant-rohera-s-us-11-117-476-b2-read-as-an-algorithm) — Hashnode
 - [Hemant Rohera: a timeline from the public record](https://hemantrohera.substack.com/p/hemant-rohera-a-timeline-from-the) — Substack
-- [Three granted inventions, with drawing sheets](https://hrohera27-dot.github.io/hemant-rohera-inventions/) — GitHub Pages
+- [Granted inventions, with drawing sheets](https://hrohera27-dot.github.io/hemant-rohera-inventions/) — GitHub Pages
 - [All articles, by topic](https://hemantrohera.com/hemant-rohera-articles.html)
 
 ### At a glance
 
-3 granted US patents · 15 journal articles (1 indexed in PubMed) · 31 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
+Granted US patents: US 12,226,183 B2 · US 10,523,019 B2 · US 11,117,476 B2 · 15 journal articles (1 indexed in PubMed) · 31 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
 
 ### Hybrid Power Pack — open-access papers, code and data
 
@@ -91,12 +91,12 @@ Every grant is held by the inventor.
 
 | Family | Granted in |
 |---|---|
-| **eMedica** — medical therapeutic device | Patents granted in the United States, Japan, Korea, Australia, Canada, Saudi Arabia, South Africa, the Eurasian Patent Office (EA 044146), the Philippines and Malaysia, including US 12,226,183 B2 |
+| **eMedica** | Patents granted in the United States, Japan, Korea, Australia, Canada, Saudi Arabia and South Africa, including US 12,226,183 B2 |
 | **Hybrid Power Pack** | US 10,523,019 B2, with grants in India, Europe (DE/GB/CH), Japan, Canada, Eurasia, UAE, Vietnam and Mexico |
 | **OMNIA Drive** | Granted in the US, India and Japan (US 11,117,476 B2 · IN 477613 · JP 7,109,623) |
 
 Patent drawings: [all 30 sheets](https://hemantrohera.com/hemant-rohera-patent-drawings.html) · explained: [Hybrid Power Pack](https://hemantrohera.com/hemant-rohera-hybrid-power-pack-patent-drawings.html) · [OMNIA Drive](https://hemantrohera.com/hemant-rohera-omnia-drive-patent-drawings.html) · [eMedica](https://hemantrohera.com/hemant-rohera-emedica-patent-drawings.html)
 
-Repository: [hemant-rohera-inventions](https://github.com/hrohera27-dot/hemant-rohera-inventions), an index of the three granted inventions with their drawing sheets.
+Repository: [hemant-rohera-inventions](https://github.com/hrohera27-dot/hemant-rohera-inventions), an index of the granted inventions with their drawing sheets.
 
 Full register with numbers and grant dates: https://hemantrohera.com/patent-register.html · Six-page synopsis (PDF): https://hemantrohera.com/hemant-k-rohera-synopsis.pdf
