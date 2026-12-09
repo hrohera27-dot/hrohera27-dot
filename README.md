@@ -29,7 +29,7 @@ Inventor and engineer, Pune, India. Granted patents for **eMedica** (US 12,226,1
 
 ### At a glance
 
-Granted US patents: US 12,226,183 B2 · US 10,523,019 B2 · US 11,117,476 B2 · 15 journal articles (1 indexed in PubMed) · 33 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
+Granted US patents: US 12,226,183 B2 · US 10,523,019 B2 · US 11,117,476 B2 · 15 journal articles (1 indexed in PubMed) · 34 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
 
 ### Hybrid Power Pack — open-access papers, code and data
 
@@ -52,6 +52,7 @@ Granted US patents: US 12,226,183 B2 · US 10,523,019 B2 · US 11,117,476 B2 · 
 |---|---|
 | **Threshold, split and band** — the three settings a state-of-charge routing rule leaves open in a multi-source vehicle power unit, and what fixes them | [10.5281/zenodo.24821520](https://doi.org/10.5281/zenodo.24821520) (version 2: [10.5281/zenodo.24832150](https://doi.org/10.5281/zenodo.24832150)) |
 | **Eleven claims, three functions** — the engineering evidence and energy accounting behind each element of the OMNIA Drive claims (US 11,117,476 B2); design analysis, no measurements | [10.5281/zenodo.24836477](https://doi.org/10.5281/zenodo.24836477) |
+| **OMNIA Drive: a patented multi-source power architecture** — eleven claims mapped to five functions; thirty-one applications on land, on water and in the air; an energy budget for fourteen duties and a year of use; derived numbers, no vehicle measurements | [10.5281/zenodo.25012835](https://doi.org/10.5281/zenodo.25012835) |
 | Calculation script — state-of-charge routing rule (MIT) | [10.5281/zenodo.24830292](https://doi.org/10.5281/zenodo.24830292) |
 
 ### Energy harvesting and power systems — open-access preprint
