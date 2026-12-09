@@ -28,7 +28,7 @@ Inventor and engineer, Pune, India. Granted patents for **eMedica** (US 12,226,1
 
 ### At a glance
 
-Granted US patents: US 12,226,183 B2 · US 10,523,019 B2 · US 11,117,476 B2 · 15 journal articles (1 indexed in PubMed) · 31 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
+Granted US patents: US 12,226,183 B2 · US 10,523,019 B2 · US 11,117,476 B2 · 15 journal articles (1 indexed in PubMed) · 32 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
 
 ### Hybrid Power Pack — open-access papers, code and data
 
@@ -82,6 +82,7 @@ Granted US patents: US 12,226,183 B2 · US 10,523,019 B2 · US 11,117,476 B2 · 
 | Electrical stimulation for erectile dysfunction and premature ejaculation — narrative review (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834908](https://doi.org/10.5281/zenodo.24834908) |
 | Stimulation in prostate-related conditions — narrative review (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834913](https://doi.org/10.5281/zenodo.24834913) |
 | Electrical stimulation and light therapy in supportive cancer care — narrative review (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24834917](https://doi.org/10.5281/zenodo.24834917) |
+| Integrating bioelectrical therapeutics and intelligent health monitoring — narrative review and design rationale, adjuvant use alongside medicines (with R. Chouhan and D. Nagpal) | [10.5281/zenodo.24994632](https://doi.org/10.5281/zenodo.24994632) |
 
 Every number in these papers is derived from first principles or a cited source. The papers are preprints, not peer reviewed.
 
