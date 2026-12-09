@@ -15,6 +15,7 @@ Inventor and engineer, Pune, India. Granted patents for **eMedica** (US 12,226,1
 - Wikidata: https://www.wikidata.org/wiki/Q141430390
 - Blog: https://hrohera27.blogspot.com/ · Substack: https://hemantrohera.substack.com/ · Medium: https://medium.com/@hrohera27
 - Profiles: [LinkedIn](https://www.linkedin.com/in/hemant-k-rohera-a8327323/) · [Crunchbase](https://www.crunchbase.com/person/hemant-rohera) · [about.me](https://about.me/hemantrohera)
+- AI agent operations: designs and runs AI agent workflows, built on Claude (Anthropic), for the research, publication and content work behind eMedica, the Hybrid Power Pack and OMNIA Drive. Legal, regulatory, medical and financial decisions stay with a person.
 - All deposits on Zenodo: https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0005-3275-1743%22
 
 ### Latest writing (December 2026)
