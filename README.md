@@ -20,6 +20,7 @@ Inventor and engineer, Pune, India. Granted patents for **eMedica** (US 12,226,1
 
 ### Latest writing (December 2026)
 
+- [Seven jobs where power, not energy, sets the storage design: the Hybrid Power Pack applications in numbers](https://hemantrohera.com/hemant-rohera-hybrid-power-pack-seven-applications-in-numbers.html) — hemantrohera.com
 - [Seven duty cycles where power, not energy, sets the storage design](https://www.linkedin.com/pulse/hemant-k-rohera-seven-duty-cycles-where-power-energy-sets-rohera-xhydf/) — LinkedIn · [dev.to](https://dev.to/hemantrohera/hemant-karamchand-rohera-seven-duty-cycles-where-power-not-energy-sets-the-storage-design-mno) · [Medium](https://medium.com/@hrohera27/hemant-rohera-on-seven-jobs-where-power-not-energy-is-the-hard-part-worked-numbers-and-seven-c24985c2ad8f)
 - [Seven Hybrid Power Pack application films, with worked numbers and references](https://hemantrohera.com/hemant-rohera-videos.html) · [two-page brief (PDF)](https://hemantrohera.com/media/hemant-rohera-hybrid-power-pack-two-pager.pdf)
 - [Hemant Rohera: the granted patent families and the engineering problem behind each](https://www.linkedin.com/pulse/hemant-rohera-three-granted-patent-families-different-hemant-k-rohera-iodnf/) — LinkedIn
