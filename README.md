@@ -27,6 +27,18 @@ Inventor and engineer, Pune, India. Granted patents for **eMedica** (US 12,226,1
 - [Granted inventions, with drawing sheets](https://hrohera27-dot.github.io/hemant-rohera-inventions/) — GitHub Pages
 - [All articles, by topic](https://hemantrohera.com/hemant-rohera-articles.html)
 
+### The science, step by step
+
+Every step, benefit and application of each invention, with the physics that justifies it, the evidence status and references:
+
+- [The Hybrid Power Pack, step by step](https://hemantrohera.com/hemant-rohera-hybrid-power-pack-science-step-by-step.html)
+- [OMNIA Drive, step by step](https://hemantrohera.com/hemant-rohera-omnia-drive-science-step-by-step.html)
+- [eMedica, step by step](https://hemantrohera.com/hemant-rohera-emedica-science-step-by-step.html)
+
+### Licensing
+
+Hemant K. Rohera is exploring licensing of his three granted patent families, and the research behind them, with multinational companies. He is the sole named inventor and holds each family personally, so a licence can be agreed directly with the patent holder. Terms can be exclusive or non-exclusive, by field of use or by territory, and can include joint development and technology transfer. Enquiries: +91 98907 99173 · https://hemantrohera.com/#licensing
+
 ### At a glance
 
 Granted US patents: US 12,226,183 B2 · US 10,523,019 B2 · US 11,117,476 B2 · 15 journal articles (1 indexed in PubMed) · 34 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
