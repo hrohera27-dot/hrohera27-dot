@@ -20,6 +20,8 @@ Inventor and engineer, Pune, India. Granted patents for **eMedica** (US 12,226,1
 
 ### Latest writing (December 2026)
 
+- [Seven duty cycles where power, not energy, sets the storage design](https://www.linkedin.com/pulse/hemant-k-rohera-seven-duty-cycles-where-power-energy-sets-rohera-xhydf/) — LinkedIn · [dev.to](https://dev.to/hemantrohera/hemant-karamchand-rohera-seven-duty-cycles-where-power-not-energy-sets-the-storage-design-mno) · [Medium](https://medium.com/@hrohera27/hemant-rohera-on-seven-jobs-where-power-not-energy-is-the-hard-part-worked-numbers-and-seven-c24985c2ad8f)
+- [Seven Hybrid Power Pack application films, with worked numbers and references](https://hemantrohera.com/hemant-rohera-videos.html) · [two-page brief (PDF)](https://hemantrohera.com/media/hemant-rohera-hybrid-power-pack-two-pager.pdf)
 - [Hemant Rohera: the granted patent families and the engineering problem behind each](https://www.linkedin.com/pulse/hemant-rohera-three-granted-patent-families-different-hemant-k-rohera-iodnf/) — LinkedIn
 - [Why a battery works better with a supercapacitor partner](https://medium.com/@hrohera27/electrification-asks-one-battery-to-do-two-jobs-at-once-hold-energy-for-hours-and-deliver-or-bf8915bcb99f) — Medium
 - [How OMNIA Drive decides where a vehicle's power comes from: US 11,117,476 B2 read as an algorithm](https://hemantkrohera.hashnode.dev/how-omnia-drive-decides-where-a-vehicle-s-power-comes-from-hemant-rohera-s-us-11-117-476-b2-read-as-an-algorithm) — Hashnode
