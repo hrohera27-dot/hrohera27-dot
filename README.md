@@ -46,6 +46,11 @@ Hemant K. Rohera is exploring licensing of his three granted patent families, an
 
 Granted US patents: US 12,226,183 B2 · US 10,523,019 B2 · US 11,117,476 B2 · 15 journal articles (1 indexed in PubMed) · 34 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
 
+### AI-assisted research workflow
+
+- Uses Claude-based agents for literature review, drafting and site publishing, with every fact and patent status checked against the source records: the [patent register](https://hemantrohera.com/patent-register.html) and the [research index](https://hemantrohera.com/research-index.html).
+- Legal, regulatory, medical and financial decisions stay with a person.
+
 ### Hybrid Power Pack — open-access papers, code and data
 
 | Work | Hub page | DOI (all versions) |
