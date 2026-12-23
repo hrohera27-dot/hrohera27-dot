@@ -7,6 +7,7 @@ Inventor and engineer, Pune, India. Granted patents for **eMedica** (US 12,226,1
 - Ventures: Rohera Emerging Energies (Hybrid Power Pack) — https://nextgenpowerpack.com/ · Rohera Industries (OMNIA Drive) — https://www.roheraindustries.com/
 - YouTube: eMedica — https://www.youtube.com/@emedicaroherahealthcare · Next Gen Power Pack (Hybrid Power Pack & OMNIA Drive) — https://www.youtube.com/@NextGenPowerPack
 - Author hub and patent register: https://hemantrohera.com/ · [Who is Hemant Rohera?](https://hemantrohera.com/who-is-hemant-karamchand-rohera.html) · [Photographs and official profiles](https://hemantrohera.com/hemant-rohera-photographs-and-profiles.html) · [Preprints, technical notes and datasets](https://hemantrohera.com/hemant-rohera-preprints-and-research-outputs.html)
+- **One page per invention** (videos, articles, papers and patents together): [eMedica](https://hemantrohera.com/emedica.html) · [Hybrid Power Pack](https://hemantrohera.com/hybrid-power-pack.html) · [OMNIA Drive](https://hemantrohera.com/omnia-drive.html) · [official patent documents: US 12,226,183 B2 and Japan 7611901](https://hemantrohera.com/emedica.html#patents)
 - **Complete publication list:** [PUBLICATIONS.md](PUBLICATIONS.md) · [BibTeX](publications.bib) · [labelled index on the hub](https://hemantrohera.com/research-index.html)
 - ORCID: https://orcid.org/0009-0005-3275-1743
 - OpenAlex: https://openalex.org/A5151382424
