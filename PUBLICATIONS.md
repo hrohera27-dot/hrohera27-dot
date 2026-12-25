@@ -1,6 +1,6 @@
 # Publications — Hemant K. Rohera
 
-ORCID [0009-0005-3275-1743](https://orcid.org/0009-0005-3275-1743) · Updated 4 December 2026 · Full index with labels: https://hemantrohera.com/research-index.html · BibTeX: [publications.bib](publications.bib)
+ORCID [0009-0005-3275-1743](https://orcid.org/0009-0005-3275-1743) · Updated 25 December 2026 · Full index with labels: https://hemantrohera.com/research-index.html · BibTeX: [publications.bib](publications.bib)
 
 Preprints and technical notes are not peer-reviewed. Concept DOIs always open the latest version.
 
@@ -18,9 +18,8 @@ All grants by jurisdiction: https://hemantrohera.com/patent-register.html
 
 ## Under peer review
 
-- Peak, rms and duty-cycle average: a compact formulation for reporting current-reduction in battery–capacitor hybrid storage — Journal of Energy Storage (Elsevier), submitted 11 October 2026
-- The Hybrid Power Pack as a Platform: Balancing, Protection and Multi-Source Charging — Batteries (MDPI), submitted 11 October 2026; revision requested
-- Sizing Supercapacitors for Minimum Weight Across Twelve Applications — Energies (MDPI), submitted 11 October 2026
+- Sizing Supercapacitors for Minimum Weight Across Twelve Applications — Journal of Energy Storage (Elsevier), submitted 10 November 2026; under review since 24 November 2026
+- How much of the ideal buffering benefit does a finite supercapacitor deliver? — Journal of Energy Storage (Elsevier), submitted 4 December 2026; with the handling editor
 
 ## Preprints and working papers (Zenodo)
 
@@ -59,6 +58,7 @@ All grants by jurisdiction: https://hemantrohera.com/patent-register.html
 - *Hybrid Power Pack: A Patented Dual-Path Architecture for Intelligent Energy Storage and High-Power Performance* (2026, preprint, v2.0) — doi:[10.5281/zenodo.25007517](https://doi.org/10.5281/zenodo.25007517)
 - *Reporting standards for claims about bioelectronic and energy-storage devices: denominators, scope statements, and the arithmetic of a zero* (2026, preprint, v1.0) — doi:[10.5281/zenodo.22828647](https://doi.org/10.5281/zenodo.22828647)
 - *Controlled Electromagnetic and Electrical Stimulation of the Agricultural Root Zone: A Testable Framework for Investigating Plant Growth, Stress Responses and Crop Protection* (2026, working paper, v1.0) — doi:[10.5281/zenodo.22829811](https://doi.org/10.5281/zenodo.22829811)
+- *Coulombic efficiency as an early cell-life signal* (2026-12-08) — doi:[10.5281/zenodo.24969721](https://doi.org/10.5281/zenodo.24969721)
 
 ## Technical notes (Zenodo)
 
@@ -70,6 +70,12 @@ All grants by jurisdiction: https://hemantrohera.com/patent-register.html
 - *Can the Earth's magnetic field be harvested? What the physics allows* (2026-09-11) — doi:[10.5281/zenodo.22700062](https://doi.org/10.5281/zenodo.22700062)
 - *A hybrid battery–capacitor architecture for transient-dominated duty cycles* (2026-09-12) — doi:[10.5281/zenodo.22718470](https://doi.org/10.5281/zenodo.22718470)
 - *Multi-source power conditioning and routing for vehicle electrical systems* (2026-09-12) — doi:[10.5281/zenodo.22718446](https://doi.org/10.5281/zenodo.22718446)
+- *Voltage-dependent capacitance and the stored energy of a supercapacitor: a worked note on a published 400 F cell model* (2026-12-02) — doi:[10.5281/zenodo.24737451](https://doi.org/10.5281/zenodo.24737451)
+- *RMS ripple current in the DC-link capacitor of a three-phase inverter: where the worst case sits* (2026-12-02) — doi:[10.5281/zenodo.24737453](https://doi.org/10.5281/zenodo.24737453)
+- *Sizing a battery–supercapacitor Hybrid Power Pack from a power and duration: an engineering calculator with every step shown* (2026-12-24) — doi:[10.5281/zenodo.25599726](https://doi.org/10.5281/zenodo.25599726)
+- *Biosignal and electrode physics: eleven short technical notes* (2026-12-24) — doi:[10.5281/zenodo.25599728](https://doi.org/10.5281/zenodo.25599728)
+- *Traction-drive and motor engineering: eleven short technical notes* (2026-12-24) — doi:[10.5281/zenodo.25599730](https://doi.org/10.5281/zenodo.25599730)
+- *Cell and supercapacitor engineering: three short technical notes* (2026-12-24) — doi:[10.5281/zenodo.25599732](https://doi.org/10.5281/zenodo.25599732)
 
 ## Datasets and code (Zenodo)
 
@@ -79,6 +85,7 @@ All grants by jurisdiction: https://hemantrohera.com/patent-register.html
 - *The Hybrid Power Pack as a Platform — calculation scripts and working data* (software) — doi:[10.5281/zenodo.22991759](https://doi.org/10.5281/zenodo.22991759)
 - *Calculation script: closed-form periodic solution and time-stepped check for a battery–supercapacitor pair under pulsed loads* (software) — doi:[10.5281/zenodo.24827365](https://doi.org/10.5281/zenodo.24827365)
 - *Calculation script: state-of-charge routing rule with threshold, split and band in a multi-source vehicle power unit* (software) — doi:[10.5281/zenodo.24830292](https://doi.org/10.5281/zenodo.24830292)
+- *Hemant Rohera: patent drawing sheets of three granted inventions (eMedica US 12,226,183 B2, Hybrid Power Pack US 10,523,019 B2, OMNIA Drive US 11,117,476 B2)* (drawings) — doi:[10.5281/zenodo.24245994](https://doi.org/10.5281/zenodo.24245994)
 
 ## Other co-authored journal articles (2022–2026)
 

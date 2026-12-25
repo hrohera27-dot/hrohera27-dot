@@ -45,7 +45,7 @@ Hemant K. Rohera is exploring licensing of his three granted patent families, an
 
 ### At a glance
 
-Granted US patents: US 12,226,183 B2 · US 10,523,019 B2 · US 11,117,476 B2 · 15 journal articles (1 indexed in PubMed) · 34 preprints · 8 technical notes · 6 datasets and code · 3 manuscripts under peer review
+Granted US patents: US 12,226,183 B2 · US 10,523,019 B2 · US 11,117,476 B2 · 15 journal articles (1 indexed in PubMed) · 36 preprints and working papers · 14 technical notes · 6 datasets and code · 2 manuscripts under peer review
 
 ### AI-assisted research workflow
 
