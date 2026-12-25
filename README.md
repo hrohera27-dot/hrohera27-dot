@@ -26,7 +26,6 @@ Inventor and engineer, Pune, India. Granted patents for **eMedica** (US 12,226,1
 - [Seven Hybrid Power Pack application films, with worked numbers and references](https://hemantrohera.com/hemant-rohera-videos.html) · [two-page brief (PDF)](https://hemantrohera.com/media/hemant-rohera-hybrid-power-pack-two-pager.pdf)
 - [Hemant Rohera: the granted patent families and the engineering problem behind each](https://www.linkedin.com/pulse/hemant-rohera-three-granted-patent-families-different-hemant-k-rohera-iodnf/) — LinkedIn
 - [Why a battery works better with a supercapacitor partner](https://medium.com/@hrohera27/electrification-asks-one-battery-to-do-two-jobs-at-once-hold-energy-for-hours-and-deliver-or-bf8915bcb99f) — Medium
-- [How OMNIA Drive decides where a vehicle's power comes from: US 11,117,476 B2 read as an algorithm](https://hemantkrohera.hashnode.dev/how-omnia-drive-decides-where-a-vehicle-s-power-comes-from-hemant-rohera-s-us-11-117-476-b2-read-as-an-algorithm) — Hashnode
 - [Hemant Rohera: a timeline from the public record](https://hemantrohera.substack.com/p/hemant-rohera-a-timeline-from-the) — Substack
 - [Granted inventions, with drawing sheets](https://hrohera27-dot.github.io/hemant-rohera-inventions/) — GitHub Pages
 - [All articles, by topic](https://hemantrohera.com/hemant-rohera-articles.html)
