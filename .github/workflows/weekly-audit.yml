@@ -20,6 +20,6 @@ jobs:
       - name: Check external links
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
-          # These sites refuse automated visitors, so they would show as false alarms.
-          args: --no-progress --max-retries 2 --timeout 20 --root-dir ${{ github.workspace }} --index-files index.html --exclude linkedin\.com --exclude crunchbase\.com --exclude medium\.com --exclude researchgate\.net --exclude scholar\.google\. './**/*.md'
+          # Refusals to automated visitors (403, 405, 429, 503) are not counted as broken links.
+          args: --no-progress --accept 200..=299,403,405,429,503 --max-retries 2 --timeout 20 --root-dir ${{ github.workspace }} --index-files index.html --exclude linkedin\.com --exclude crunchbase\.com --exclude medium\.com --exclude researchgate\.net --exclude scholar\.google\. './**/*.md'
           fail: false
