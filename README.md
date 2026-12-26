@@ -116,7 +116,7 @@ Every grant is held by the inventor.
 | Family | Granted in |
 |---|---|
 | **eMedica** | Patents granted in the United States, Japan, Korea, Australia, Canada, Saudi Arabia, South Africa, the Philippines, Malaysia and Eurasia, including US 12,226,183 B2 |
-| **Hybrid Power Pack** | Granted in India (IN 301517), the United States (US 10,523,019 B2), Europe (EP 3 320 595, validated in Germany, the United Kingdom and Switzerland), Japan (JP 6644883), Canada (CA 2,991,527), Mexico (MX 377263), the United Arab Emirates (UAE 4059, register confirmation pending) and Vietnam (VN 0040455) |
+| **Hybrid Power Pack** | Granted in India (IN 301517), the United States (US 10,523,019 B2), Europe (EP 3 320 595, validated in Germany, the United Kingdom and Switzerland), Japan (JP 6644883), Canada (CA 2,991,527), Mexico (MX 377263), Vietnam (VN 0040455), the United Arab Emirates (UAE 4059) and Eurasia (EA 035682, maintained in Russia) |
 | **OMNIA Drive** | Granted in the US, India, Japan and Eurasia (US 11,117,476 B2 · IN 477613 · JP 7,109,623 · EA 036594) |
 
 Patent drawings: [all 30 sheets](https://hemantrohera.com/hemant-rohera-patent-drawings.html) · explained: [Hybrid Power Pack](https://hemantrohera.com/hemant-rohera-hybrid-power-pack-patent-drawings.html) · [OMNIA Drive](https://hemantrohera.com/hemant-rohera-omnia-drive-patent-drawings.html) · [eMedica](https://hemantrohera.com/hemant-rohera-emedica-patent-drawings.html)
